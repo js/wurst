@@ -1,15 +1,27 @@
 # wurst
 
-To install dependencies:
+An AI-powered coding assistant that can read files, write files, and run shell commands to help you with your projects. Give it a prompt and it will use Claude AI to understand your request and perform the necessary actions.
+
+## Installation
 
 ```bash
 bun install
 ```
 
-To run:
+## Usage
 
 ```bash
-bun run index.ts
+bun run src/index.ts "your prompt here"
 ```
 
-This project was created using `bun init` in bun v1.1.42. [Bun](https://bun.sh) is a fast all-in-one JavaScript runtime.
+Example:
+
+```bash
+bun run src/index.ts "Create a simple Express.js server with a hello world route"
+```
+
+## Requirements
+
+- Bun runtime
+- Anthropic API key (set in `.env` file as `ANTHROPIC_API_KEY`)
+
