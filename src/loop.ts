@@ -3,7 +3,7 @@ import { executeTool, toolDefinitions } from "./tools";
 
 const client = new Anthropic();
 
-const SYSTEM_PROMPT = `You are a helpful coding assistant. You have access to tool that let you read files, write files, and run shell commands.
+const SYSTEM_PROMPT = `You are a helpful coding assistant. You have access to tools that let you read files, write files, and run shell commands.
 
 When you need to explore a codebase, start by listing files, then read the relevant ones. Always explain what you're doing and why.`;
 
